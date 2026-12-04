@@ -67,6 +67,8 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 48px 0; }
 .highlight h3 { font-style: italic; }
 
 .logos { margin-top: 40px; }
+main > .logos:first-child { margin-top: 0; }
+main > .logos:first-child h4:first-child { margin-top: 8px; }
 .logos h4 {
   font-family: var(--serif); font-weight: 400; text-transform: uppercase;
   letter-spacing: 0.15em; font-size: 14px; color: var(--muted); text-align: center;
