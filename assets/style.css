@@ -35,7 +35,7 @@ img { max-width: 100%; height: auto; display: block; }
   align-items: center;
   padding: 28px 32px;
 }
-.site-header nav { display: flex; gap: 18px; }
+.site-header nav { display: flex; gap: 28px; }
 .site-header nav a,
 .site-title {
   color: var(--text);
@@ -43,7 +43,7 @@ img { max-width: 100%; height: auto; display: block; }
   text-transform: uppercase;
   letter-spacing: 0.12em;
 }
-.site-header nav a { font-size: 12px; }
+.site-header nav a { font-size: 16px; padding: 6px 0; }
 .site-header nav a[aria-current="page"] { color: var(--accent); }
 .site-title { font-family: var(--serif); font-size: 20px; letter-spacing: 0.25em; }
 
@@ -71,11 +71,11 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 48px 0; }
   letter-spacing: 0.15em; font-size: 14px; color: var(--muted); text-align: center;
   margin: 40px 0 16px;
 }
-.logos img { margin: 0 auto; }
+/* multiply makes the logos' white background take on the page colour */
+.logos img { margin: 0 auto; mix-blend-mode: multiply; }
 
 /* ---------- Research ---------- */
-.paper { display: grid; grid-template-columns: 260px 1fr; gap: 36px; margin: 56px 0; }
-.paper img { width: 100%; }
+.paper { margin: 48px 0; }
 .paper h3 { font-style: italic; margin-top: 0; }
 .paper p { margin: 8px 0; font-size: 16px; }
 .paper .status { font-weight: 600; }
@@ -110,7 +110,7 @@ footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px
   .site-header nav { justify-content: center; order: 2; }
   .site-title { order: 1; }
   main { padding: 16px 16px 60px; }
-  .intro, .paper { grid-template-columns: 1fr; gap: 20px; }
+  .intro { grid-template-columns: 1fr; gap: 20px; }
   .intro img { width: 160px; margin: 0 auto; }
-  .paper img { max-width: 320px; }
+  .site-header nav a { font-size: 15px; }
 }
