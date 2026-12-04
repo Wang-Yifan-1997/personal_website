@@ -35,7 +35,8 @@ img { max-width: 100%; height: auto; display: block; }
   align-items: center;
   padding: 28px 32px;
 }
-.site-header nav { display: flex; gap: 28px; }
+.site-header nav { display: flex; gap: 28px; grid-column: 3; grid-row: 1; justify-content: flex-end; }
+.site-header .site-title { grid-column: 2; grid-row: 1; }
 .site-header nav a,
 .site-title {
   color: var(--text);
@@ -107,8 +108,9 @@ footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px
 /* ---------- Mobile ---------- */
 @media (max-width: 700px) {
   .site-header { grid-template-columns: 1fr; gap: 12px; padding: 20px 16px; text-align: center; }
-  .site-header nav { justify-content: center; order: 2; }
-  .site-title { order: 1; }
+  .site-header .site-title { grid-column: 1; grid-row: 1; }
+  .site-header nav { grid-column: 1; grid-row: 2; justify-content: center; }
+  .site-header > span { display: none; }
   main { padding: 16px 16px 60px; }
   .intro { grid-template-columns: 1fr; gap: 20px; }
   .intro img { width: 160px; margin: 0 auto; }
