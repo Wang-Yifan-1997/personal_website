@@ -76,7 +76,9 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 48px 0; }
 .logos img { margin: 0 auto; mix-blend-mode: multiply; }
 
 /* ---------- Research ---------- */
-.paper { margin: 48px 0; }
+.paper { margin: 36px 0; }
+html { scroll-behavior: smooth; }
+#research { scroll-margin-top: 24px; }
 .paper h3 { font-style: italic; margin-top: 0; }
 .paper p { margin: 8px 0; font-size: 16px; }
 .paper .status { font-weight: 600; }

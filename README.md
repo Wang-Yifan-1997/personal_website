@@ -5,7 +5,7 @@ Personal website, plain HTML/CSS, hosted on GitHub Pages.
 | File | Page |
 |---|---|
 | `index.html` | Home (`/`) |
-| `research.html` | Research (`/research`) |
+| `research.html` | Redirects old `/research` links to `/#research` |
 | `new-page.html` | Other (`/new-page`, kept so old links still work) |
 | `assets/style.css` | All styling (colours/fonts at the top) |
 | `assets/img/` | Images |
@@ -22,7 +22,7 @@ git commit -m "Update website"
 git push
 ```
 
-To add a paper, copy one `<article class="paper">…</article>` block in `research.html`.
+To add a paper, copy one `<article class="paper">…</article>` block in `index.html`.
 
 Preview locally: `python -m http.server 8000` in this folder, then open http://localhost:8000
 (locally use `research.html`; on GitHub Pages `/research` works without `.html`).
